@@ -27,7 +27,7 @@ new Chart(ctx, myChartConfig);
 ```
 
 Det intressanta, dvs utfornmingen av grafen, *myChartConfig*, ligger i konfigurationen.
-Grafkonfigurationen är ett objekt som tar in minst 3 värden (type, data och options) enligt följande...
+Grafkonfigurationen är ett objekt som tar in minst 3 värden (```type```, ```data``` och ```options```) enligt följande...
 
 ```javascript
 const myChartConfig = {
@@ -95,4 +95,50 @@ const myOptions = { scales: { y: { beginAtZero: true } }, plugins: { legend: {di
 datasets: [{ data: myValues, backgroundColor: myColors, borderColor: myBorderColor, borderWidth: 2 }],
 ```
 
+## Type
 
+| Type | Typ | Notering |
+|-----|-----|-----|
+| Bar | Stapel |
+| Bubble | Bubbel | { x, y, r }, {... |
+| Doughnut | Munk |  |
+| Pie | Vektor |  |
+| Line | Linje |  |
+| Polar | Rosdiagram |  |
+| Radar | "Spindelnät" |  |
+| Scatter | Punktdiagram | { x, y }, {... |
+
+## Data
+
+Data i datasets kan vara...
+
+```Array[]```
+```javascript
+datasets: [{
+  data: [20, 10]
+}],
+```
+
+```Array av Array'er[[..]]```
+```javascript
+datasets: [{
+  data: [[10, 20], [15, null], [20, 10]]
+}],
+```
+
+```Objekt[{..}]```
+```javascript
+datasets: [{
+  data: [{x: 10, y: 20}, {x: 15, y: null}, {x: 20, y: 10}]
+}],
+```
+
+## Options
+
+Inställningar i *options* skriver över ChartJS *defaultvärden*. Exempelvis kan följande sättas...
+
+```javascript
+responsive: true | false
+animation: true | false
+Scales: { y: { beginAtZero: true | false }
+```
