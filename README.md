@@ -4,8 +4,8 @@ Ett populärt JS-bibliotek som skapar responsiva grafiska visualiseringar av dat
 ChartJS kräver... 
 
 1. länk till ChartJS via t.ex. CDN
-2. ett **canvas** element i HTML
-3. ett Chart-objekt som refererar till **canvas**-elementet + dess data och konfiguration
+2. ett *canvas* element i HTML
+3. ett javascript Chart-objekt som refererar till *canvas*-elementet + dess data och konfiguration
 
 HTML
 ```html
