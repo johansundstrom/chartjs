@@ -41,7 +41,7 @@ const myChartConfig = {
 
 ```
 
-Ett fungerande minimerat exempel
+Ett fungerande minimerat exempel - Se mappen LAB01
 
 ```html
 <!doctype html>
@@ -85,7 +85,7 @@ Ett fungerande minimerat exempel
 
 Fler inställningar går att göra. Anledningen att ovanstående minimala konfiguration ändå blir till en graf är att många av ChartJS *default settings* är aktiverade, t.ex. att det blir blå staplar med mörkblå *borders*. 
 
-Fler konfigurationer
+Fler konfigurationer - se mappen LAB02
 
 ```javascript
 const myColors = ["#ff000080", "#0000ff80", "#3cb37180"];
