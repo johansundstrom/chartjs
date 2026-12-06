@@ -26,7 +26,7 @@ const myChartConfig = { type: '', data: {}, options: {} };
 new Chart(ctx, myChartConfig);
 ```
 
-Det intressanta, dvs utfornmingen av grafen, ligger i konfigurationen
+Det intressanta, dvs utfornmingen av grafen, *myChartConfig*, ligger i konfigurationen.
 Grafkonfigurationen är ett objekt som tar in minst 3 värden enligt följande...
 
 ```javascript
@@ -82,3 +82,5 @@ Ett fungerande minimerat exempel
   </body>
 </html>
 ```
+
+Fler inställningar går att göra. Anledningen att ovanstående minimala konfiguration blir till en graf är att många av ChartJS *default settings* är aktiverade, t.ex. att det blir blå staplar med mörkblå *borders*
