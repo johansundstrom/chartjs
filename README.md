@@ -27,7 +27,7 @@ new Chart(ctx, myChartConfig);
 ```
 
 Det intressanta, dvs utfornmingen av grafen, *myChartConfig*, ligger i konfigurationen.
-Grafkonfigurationen är ett objekt som tar in minst 3 värden enligt följande...
+Grafkonfigurationen är ett objekt som tar in minst 3 värden (type, data och options) enligt följande...
 
 ```javascript
 const myChartConfig = {
