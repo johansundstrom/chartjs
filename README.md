@@ -5,7 +5,7 @@ ChartJS kräver...
 
 1. länk till ChartJS via t.ex. CDN
 2. ett **canvas** element i HTML
-3. ett Chart-objekt som refererar till **canvas**-elementet + dess configuration
+3. ett Chart-objekt som refererar till **canvas**-elementet + dess data och konfiguration
 
 HTML
 ```html
@@ -83,4 +83,16 @@ Ett fungerande minimerat exempel
 </html>
 ```
 
-Fler inställningar går att göra. Anledningen att ovanstående minimala konfiguration blir till en graf är att många av ChartJS *default settings* är aktiverade, t.ex. att det blir blå staplar med mörkblå *borders*
+Fler inställningar går att göra. Anledningen att ovanstående minimala konfiguration ändå blir till en graf är att många av ChartJS *default settings* är aktiverade, t.ex. att det blir blå staplar med mörkblå *borders*. 
+
+Fler konfigurationer
+
+```javascript
+const myColors = ["#ff000080", "#0000ff80", "#3cb37180"];
+const myBorderColor = [ '#ff0000ff', '#0000ffff', '#3cb371ff' ];
+const myOptions = { scales: { y: { beginAtZero: true } }, plugins: { legend: {display: false}} };
+
+datasets: [{ data: myValues, backgroundColor: myColors, borderColor: myBorderColor, borderWidth: 2 }],
+```
+
+
