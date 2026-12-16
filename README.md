@@ -3,28 +3,39 @@
 Ett populärt JS-bibliotek som skapar responsiva grafiska visualiseringar av data.
 ChartJS kräver... 
 
-1. länk till ChartJS via t.ex. CDN
+1. länk till ChartJS-biblioteket via t.ex. CDN
 2. ett *canvas* element i HTML
-3. ett javascript Chart-objekt som refererar till *canvas*-elementet + dess data och konfiguration
+3. en *kontext-variabel* som hänvisar till canvas-elementet's id. Ordet *kontext* kommer från att ritoperationer utförs inom ett visst sammanhang
+4. ett konfig-objekt med Chart-objektets alla invärden som typ av graf, data samt optioner
+5. en ny instans av klassen Chart (från biblioteket Chart.js) med argumenten kontext och konfiguration
 
-HTML
 ```html
 <head>
+
+  <!-- enl. punkt 1 ovan -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 
 <body>
-<canvas id="myChart"></canvas>
+  <!-- enl. punkt 2 ovan -->
+  <canvas id="myChart"></canvas>
 ...
 </body>
 ```
 
 JavaScript
 ```javascript
+// enl. punkt 3 ovan
+const context = document.getElementById("myChart");
+
+// enl. punkt 4 ovan
 const myChartConfig = { type: '', data: {}, options: {} };
 
-new Chart(ctx, myChartConfig);
+// enl. punkt 5 ovan
+new Chart(context, myChartConfig);
 ```
+
+## Grafkonfigurationen
 
 Det intressanta, dvs utfornmingen av grafen, *myChartConfig*, ligger i konfigurationen.
 Grafkonfigurationen är ett objekt som tar in minst 3 värden (```type```, ```data``` och ```options```) enligt följande...
@@ -59,7 +70,7 @@ Ett fungerande minimerat exempel - Se mappen LAB01
 
     <script>
       // Skapa javascriptobjektet 'ctx' av canvas elementet
-      const ctx = document.getElementById("myChart");
+      const context = document.getElementById("myChart");
 
       // Här är exempeldata och minimal konfiguration
       const myType = "bar";
@@ -76,8 +87,8 @@ Ett fungerande minimerat exempel - Se mappen LAB01
         options: {}
       };
 
-      // Här blir data och konfiguration invärde till objektet Chart
-      new Chart(ctx, myChartConfig);
+      // Här blir data och konfiguration invärde till nya klassen Chart
+      new Chart(context, myChartConfig);
     </script>
   </body>
 </html>
