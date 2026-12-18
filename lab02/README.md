@@ -22,15 +22,17 @@ Utökat exempel
       const myType = "bar";
       const myLabels = ["Apelsin", "Banan", "Citron"];
       const myValues = [23, 18, 17];
-      const myColors = ["#ff000080", "#0000ff80", "#3cb37180"];
-      const myBorderColor = [ '#ff0000cc', '#0000ffcc', '#3cb371cc' ];
+      const myColors = ["#ff000033", "#0000ff33", "#3cb37133"];
+      const myBorderColor = [ '#ff000080', '#0000ff80', '#3cb37180' ];
+      const myBorderWidth = 2;
+      const borderRadius = 10;
       const myOptions = { scales: { y: { beginAtZero: true } }, plugins: { legend: {display: false}} };
 
       const myChartConfig = {
         type: myType,
         data: {
           labels: myLabels,
-          datasets: [{ data: myValues, backgroundColor: myColors, borderColor: myBorderColor, borderWidth: 2 }],
+          datasets: [{ data: myValues, backgroundColor: myColors, borderColor: myBorderColor, borderWidth: myBorderWidth, borderRadius: borderRadius }],
         },
         options: myOptions,
         plugins: [],
