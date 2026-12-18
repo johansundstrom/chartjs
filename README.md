@@ -95,6 +95,7 @@ Ett fungerande minimerat exempel - Se mappen LAB01
 ```
 
 Resultat
+
 ![Resultat](images/screenshot.png)
 
 Fler inställningar går att göra. Anledningen att ovanstående minimala konfiguration ändå blir till en graf är att många av ChartJS *default settings* är aktiverade, t.ex. att det blir blå staplar med mörkblå *borders*. 
